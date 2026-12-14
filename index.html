@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portofolio pribadi Zihan Aulia Rahman, siswa Rekayasa Perangkat Lunak (RPL) yang tertarik pada pengembangan web dan pemrograman." />
+  <title>Zihan Aulia Rahman — Siswa Rekayasa Perangkat Lunak</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Google Fonts: Plus Jakarta Sans (dengan fallback system-ui) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet Utama -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- =========================================================
+       Header & Navigasi Sticky
+  ========================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Beranda Zihan Aulia Rahman">
+        <span class="brand-mark">ZA</span>
+        <span class="brand-name">Zihan Aulia Rahman</span>
+      </a>
+
+      <!-- Tombol Menu Mobile -->
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Buka atau tutup menu navigasi"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <!-- Tautan Navigasi -->
+      <nav class="primary-nav" id="primary-nav" aria-label="Navigasi Utama">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Beranda</a></li>
+          <li><a href="#about" class="nav-link">Tentang</a></li>
+          <li><a href="#skills" class="nav-link">Keahlian</a></li>
+          <li><a href="#projects" class="nav-link">Proyek</a></li>
+          <li><a href="#contact" class="nav-link">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         A. Bagian Beranda / Hero
+    ========================================================= -->
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="hero-greeting">Halo, saya</p>
+          <h1 class="hero-title">Zihan Aulia Rahman</h1>
+          <p class="hero-subtitle">Siswa Rekayasa Perangkat Lunak</p>
+          <p class="hero-description">
+            Siswa SMK jurusan Rekayasa Perangkat Lunak (RPL) yang memiliki ketertarikan besar pada pengembangan web, antarmuka yang bersih, dan pemrograman.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
+            <a href="#contact" class="btn btn-secondary">Hubungi Saya</a>
+          </div>
+        </div>
+
+        <!-- Foto Profil (tersimpan di folder assets/images/) -->
+        <div class="hero-media reveal">
+          <div class="profile-frame">
+            <img
+              src="assets/images/profile.jpeg"
+              alt="Foto profil Zihan Aulia Rahman"
+              class="profile-image"
+              width="360"
+              height="360"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         B. Bagian Tentang Saya
+    ========================================================= -->
+    <section class="section section-tinted" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Tentang Saya</span>
+          <h2 class="section-title">Belajar, Berkarya, dan Berkembang di Dunia Pemrograman</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              Saya <strong>Zihan Aulia Rahman</strong>, seorang siswa Sekolah Menengah Kejuruan (SMK) jurusan <strong>Rekayasa Perangkat Lunak (RPL)</strong>. Sejak pertama kali menulis kode HTML, saya senang mengubah ide menjadi aplikasi web yang sederhana dan bermanfaat.
+            </p>
+            <p>
+              Ketertarikan utama saya berada di bidang pengembangan web, logika pemrograman, dan teknologi web modern. Selama belajar di sekolah, saya terbiasa membuat halaman web statis, aplikasi CRUD menggunakan PHP dan Laravel, serta merancang basis data di MySQL sambil berkolaborasi dengan teman menggunakan Git dan GitHub.
+            </p>
+            <p>
+              Setiap tugas sekolah dan latihan mandiri membantu saya memahami cara menulis kode yang lebih rapi, memecahkan masalah secara bertahap, dan membangun pengalaman pengguna yang nyaman.
+            </p>
+          </div>
+
+          <aside class="about-card reveal" aria-label="Ringkasan profil siswa">
+            <h3 class="about-card-title">Profil Singkat</h3>
+            <dl class="profile-details">
+              <div class="detail-row">
+                <dt>Nama</dt>
+                <dd>Zihan Aulia Rahman</dd>
+              </div>
+              <div class="detail-row">
+                <dt>Pendidikan</dt>
+                <dd>SMK — Rekayasa Perangkat Lunak (RPL)</dd>
+              </div>
+              <div class="detail-row">
+                <dt>Fokus</dt>
+                <dd>Pengembangan Web &amp; Pemrograman</dd>
+              </div>
+              <div class="detail-row">
+                <dt>Teknologi Utama</dt>
+                <dd>HTML, CSS, JavaScript, PHP, Laravel, MySQL</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         C. Bagian Keahlian
+    ========================================================= -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Keahlian</span>
+          <h2 class="section-title">Kemampuan Teknis &amp; Soft Skills</h2>
+          <p class="section-subtitle">
+            Teknologi yang saya pelajari untuk membangun proyek web serta kemampuan kerja sama yang saya latih selama sekolah.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Hard Skills -->
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">Hard Skills</h3>
+            <ul class="skill-list" aria-label="Kemampuan teknis">
+              <li class="skill-tag">HTML</li>
+              <li class="skill-tag">CSS</li>
+              <li class="skill-tag">JavaScript</li>
+              <li class="skill-tag">PHP</li>
+              <li class="skill-tag">Laravel</li>
+              <li class="skill-tag">MySQL</li>
+              <li class="skill-tag">Git &amp; GitHub</li>
+            </ul>
+          </div>
+
+          <!-- Soft Skills -->
+          <div class="skill-group reveal">
+            <h3 class="skill-group-title">Soft Skills</h3>
+            <ul class="skill-list" aria-label="Kemampuan interpersonal">
+              <li class="skill-tag skill-tag-soft">Komunikasi</li>
+              <li class="skill-tag skill-tag-soft">Kerja Sama Tim</li>
+              <li class="skill-tag skill-tag-soft">Pemecahan Masalah</li>
+              <li class="skill-tag skill-tag-soft">Manajemen Waktu</li>
+              <li class="skill-tag skill-tag-soft">Mudah Beradaptasi</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         D. Bagian Proyek Saya (3 Proyek)
+         CATATAN EDIT:
+         - Ganti "src" gambar dengan screenshot proyek Anda di assets/images/
+         - Ubah judul, deskripsi, tag teknologi, dan tautan href di bawah ini
+    ========================================================= -->
+    <section class="section section-tinted" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Proyek Saya</span>
+          <h2 class="section-title">Proyek Sekolah &amp; Latihan</h2>
+          <p class="section-subtitle">
+            Beberapa proyek pilihan yang saya buat selama belajar di jurusan Rekayasa Perangkat Lunak.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Proyek 1 -->
+          <article class="project-card reveal">
+            <div class="project-thumb-wrap">
+              <img
+                src="assets/images/project-pemesanan-makanan.jpg"
+                alt="Pratinjau Aplikasi Pemesanan Makanan"
+                class="project-thumb"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Aplikasi Pemesanan Makanan</h3>
+              <p class="project-desc">
+                Aplikasi pemesanan makanan dan minuman restoran dengan form data pemesan, nomor meja, pilihan menu berkategori, dan jumlah porsi.
+              </p>
+              <ul class="project-tech" aria-label="Teknologi yang digunakan">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>PHP</li>
+                <li>MySQL</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/Zihanaulia-rahman/pemesananmakanan" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  Repositori GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyek 2 -->
+          <article class="project-card reveal">
+            <div class="project-thumb-wrap">
+              <img
+                src="assets/images/project-sistem-laundry.png"
+                alt="Pratinjau Sistem Laundry Klinzy"
+                class="project-thumb"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Sistem Manajemen Laundry</h3>
+              <p class="project-desc">
+                Aplikasi manajemen laundry (Klinzy) untuk pencatatan data pelanggan, status pembayaran awal, login petugas, dan konfirmasi cucian.
+              </p>
+              <ul class="project-tech" aria-label="Teknologi yang digunakan">
+                <li>Laravel</li>
+                <li>PHP</li>
+                <li>MySQL</li>
+                <li>CSS</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/Zihanaulia-rahman/sistemlaundry" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  Repositori GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyek 3 -->
+          <article class="project-card reveal">
+            <div class="project-thumb-wrap">
+              <img
+                src="assets/images/project-reservasi-padel.jpg"
+                alt="Pratinjau Website Reservasi Lapangan Padel"
+                class="project-thumb"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Reservasi Lapangan Padel</h3>
+              <p class="project-desc">
+                Website pemesanan arena padel (PadelHub Indonesia) untuk melihat daftar lapangan panoramik, indoor, maupun outdoor serta melakukan reservasi jadwal bermain.
+              </p>
+              <ul class="project-tech" aria-label="Teknologi yang digunakan">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>PHP</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/Zihanaulia-rahman/lapangan-padel" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  Repositori GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         E. Bagian Kontak
+         CATATAN EDIT:
+         - Ganti email, GitHub, dan Instagram placeholder dengan tautan asli Anda
+    ========================================================= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-box reveal">
+          <span class="section-eyebrow">Kontak</span>
+          <h2 class="section-title">Mari Terhubung</h2>
+          <p class="contact-text">
+            Saya terbuka untuk kesempatan belajar, kolaborasi proyek sekolah, atau bertukar pengalaman seputar pemrograman. Silakan hubungi saya melalui tautan di bawah ini.
+          </p>
+
+          <div class="contact-actions">
+            <a href="mailto:zihanauliaarahman22@gmail.com" class="contact-btn">
+              <img src="assets/icons/email.svg" alt="" class="contact-icon" width="20" height="20" aria-hidden="true" />
+              <span>Email</span>
+            </a>
+
+            <a href="https://github.com/Zihanaulia-rahman" target="_blank" rel="noopener noreferrer" class="contact-btn">
+              <img src="assets/icons/github.svg" alt="" class="contact-icon" width="20" height="20" aria-hidden="true" />
+              <span>GitHub</span>
+            </a>
+
+            <a href="https://www.instagram.com/2lizyy/" target="_blank" rel="noopener noreferrer" class="contact-btn">
+              <img src="assets/icons/instagram.svg" alt="" class="contact-icon" width="20" height="20" aria-hidden="true" />
+              <span>Instagram</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       F. Footer
+  ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> Zihan Aulia Rahman. Hak cipta dilindungi.</p>
+      <a href="#home" class="footer-top-link">Kembali ke atas</a>
+    </div>
+  </footer>
+
+  <!-- JavaScript Vanilla -->
+  <script src="js/script.js"></script>
+</body>
+</html>
